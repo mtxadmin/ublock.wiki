@@ -1,5 +1,5 @@
 
-- Writing Adblock Plus filters: https://adblockplus.org/en/filters 
+- Writing Adblock Plus filters: https://adblockplus.org/en/filters <br>
 Describes older syntax, but all things are still actual for uBlock Origin.
 
 - The same manual, extended version: https://help.eyeo.com/en/adblockplus/how-to-write-filters
