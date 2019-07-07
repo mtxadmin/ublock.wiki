@@ -1,9 +1,13 @@
 
-- Writing Adblock Plus filters: https://adblockplus.org/en/filters <br>
+- Writing Adblock Plus filters:<br>
+https://adblockplus.org/en/filters <br>
 Describes older syntax, but all things are still actual for uBlock Origin.
 
-- The same manual, extended version: https://help.eyeo.com/en/adblockplus/how-to-write-filters
+- The same manual, extended version:<br>
+https://help.eyeo.com/en/adblockplus/how-to-write-filters
 
-- uBlock Origin manual: https://github.com/gorhill/uBlock/wiki/Procedural-cosmetic-filters
+- uBlock Origin manual:<br>
+https://github.com/gorhill/uBlock/wiki/Procedural-cosmetic-filters
 
-- List of uBlock Origin scriptlets: https://github.com/gorhill/uBlock/wiki/Resources-Library
+- List of uBlock Origin scriptlets:<br>
+https://github.com/gorhill/uBlock/wiki/Resources-Library
