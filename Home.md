@@ -13,3 +13,8 @@ https://github.com/gorhill/uBlock/wiki/Inline-script-tag-filtering
 
 - List of uBlock Origin scriptlets:<br>
 https://github.com/gorhill/uBlock/wiki/Resources-Library
+
+<br>Examples:
+
+All elements after ##.wrapper-content-main > h2 (but not text):<br>
+##.wrapper-content-main > h2 ~ *
