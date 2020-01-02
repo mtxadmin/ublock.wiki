@@ -8,7 +8,8 @@ https://help.eyeo.com/en/adblockplus/how-to-write-filters
 
 - uBlock Origin manual:<br>
 https://github.com/gorhill/uBlock/wiki/Procedural-cosmetic-filters<br>
-https://github.com/gorhill/uBlock/wiki/Static-filter-syntax
+https://github.com/gorhill/uBlock/wiki/Static-filter-syntax<br>
+https://github.com/gorhill/uBlock/wiki/Inline-script-tag-filtering
 
 - List of uBlock Origin scriptlets:<br>
 https://github.com/gorhill/uBlock/wiki/Resources-Library
