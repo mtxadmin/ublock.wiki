@@ -7,7 +7,7 @@ Describes older syntax, but all things are still actual for uBlock Origin.
 https://help.eyeo.com/en/adblockplus/how-to-write-filters
 
 - uBlock Origin manual:<br>
-https://github.com/gorhill/uBlock/wiki/Procedural-cosmetic-filters
+https://github.com/gorhill/uBlock/wiki/Procedural-cosmetic-filters<br>
 https://github.com/gorhill/uBlock/wiki/Static-filter-syntax
 
 - List of uBlock Origin scriptlets:<br>
