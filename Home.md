@@ -17,4 +17,5 @@ https://github.com/gorhill/uBlock/wiki/Resources-Library
 <br>Examples:
 
 All elements after ##.wrapper-content-main > h2 (but not text):<br>
-##.wrapper-content-main > h2 ~ *
+##.wrapper-content-main > h2 ~ *<br>
+##.wrapper-content-main > h2 + *
