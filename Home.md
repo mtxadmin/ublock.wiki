@@ -17,7 +17,7 @@ https://github.com/gorhill/uBlock/wiki/Resources-Library
 - Yet another manual:<br>
 https://github.com/DandelionSprout/adfilt/blob/master/Wiki/SyntaxMeaningsThatAreActuallyHumanReadable.md
 
-- Syntax quirks
+- Syntax quirks:<br>
 https://github.com/gorhill/uBlock/wiki/Syntax-quirks
 
 <br>Examples:
