@@ -28,3 +28,6 @@ https://github.com/gorhill/uBlock/wiki/Syntax-quirks
 All elements after ##.wrapper-content-main > h2 (but not text):<br>
 ##.wrapper-content-main > h2 ~ *<br>
 ##.wrapper-content-main > h2 + *
+
+<br>Shadow root issue:<br>
+https://github.com/uBlockOrigin/uBlock-issues/issues/803
