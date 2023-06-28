@@ -21,7 +21,7 @@ https://github.com/DandelionSprout/adfilt/blob/master/Wiki/SyntaxMeaningsThatAre
 https://adguard.com/kb/ru/general/ad-filtering/create-own-filters/
 
 - Syntax quirks:<br>
-https://github.com/gorhill/uBlock/wiki/Syntax-quirks
+https://github.com/gorhill/uBlock/wiki/Syntax-quirks<br>
 https://github.com/uBlockOrigin/uBlock-issues/wiki/Filter-performance
 
 <br>Examples:
