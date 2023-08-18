@@ -37,3 +37,5 @@ Matches-css with regexps (from gorhill [wiki](https://github.com/gorhill/uBlock/
 facet.wp.pl##div[class^="_"]:matches-css(background-image: /^url\("data:image/png;base64,/)
 
 https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#permissions
+
+||example.com$replace=/bad/good/
