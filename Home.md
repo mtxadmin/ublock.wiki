@@ -32,3 +32,6 @@ All elements after ##.wrapper-content-main > h2 (but not text):<br>
 
 <br>Shadow root issue:<br>
 https://github.com/uBlockOrigin/uBlock-issues/issues/803
+
+Matches-css with regexps (from gorhill [wiki](https://github.com/gorhill/uBlock/wiki/Procedural-cosmetic-filters)):<br>
+facet.wp.pl##div[class^="_"]:matches-css(background-image: /^url\("data:image/png;base64,/)
