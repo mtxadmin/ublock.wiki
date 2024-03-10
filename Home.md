@@ -40,5 +40,5 @@ https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#permissions
 
 ||example.com$replace=/bad/good/
 
-Some xpath good examples:<br>
+Some xpath good examples (for [:xpath(arg)](https://github.com/gorhill/uBlock/wiki/Procedural-cosmetic-filters#subjectxpatharg)):<br>
 https://devhints.io/xpath
