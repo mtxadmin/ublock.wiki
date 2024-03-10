@@ -39,3 +39,6 @@ facet.wp.pl##div[class^="_"]:matches-css(background-image: /^url\("data:image/pn
 https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#permissions
 
 ||example.com$replace=/bad/good/
+
+Some xpath good examples:<br>
+https://devhints.io/xpath
